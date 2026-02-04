@@ -1,0 +1,33 @@
+# --- Java Compilation ---
+*.class
+
+# --- IDEs & Editors ---
+# IntelliJ
+.idea/
+*.iml
+out/
+gen/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+*.eml
+*.userlibraries
+
+# VS Code
+.vscode/
+
+# Zed
+.zed/
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build & Temporary ---
+target/
+build/
+.gradle/
